@@ -1,0 +1,13 @@
+{
+  "trungkien": {
+    "password": "123456",
+    "fullName": "Trung Kiên Đỗ",
+    "email": "",
+    "avatar": "/uploads/img_trungkien_avatar_1781450254686.jpg"
+  },
+  "hoangdo": {
+    "password": "123456",
+    "fullName": "Hoàng Đình Đô",
+    "email": ""
+  }
+}

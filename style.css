@@ -1,0 +1,95 @@
+.flip-card {
+    perspective: 1000px;
+    height: 250px;
+}
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+.flip-card.flipped .flip-card-inner {
+    transform: rotateY(180deg);
+}
+.flip-card.flipped .flip-card-front {
+    pointer-events: none;
+}
+.flip-card:not(.flipped) .flip-card-back {
+    pointer-events: none;
+}
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    padding: 1rem;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+}
+.flip-card-back {
+    transform: rotateY(180deg);
+    background-color: #f3f4f6;
+}
+
+/* Chế độ ban đêm (Dark Mode) cho thẻ học */
+.dark .flip-card-front {
+    background-color: #1f2937;
+    border-color: #374151;
+}
+.dark .flip-card-back {
+    background-color: #374151;
+    border-color: #4b5563;
+}
+
+/* Hiệu ứng cho Custom Confirmation Modal */
+#confirm-modal {
+    backdrop-filter: blur(4px);
+    transition: all 0.3s ease;
+}
+#confirm-modal-content {
+    transition: transform 0.2s ease-out, opacity 0.2s ease-out;
+}
+
+#search-input {
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#search-input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+#avatar-container {
+    cursor: pointer;
+}
+
+#sidebar-avatar {
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Hiệu ứng rung (shake) cho Modal */
+@keyframes shake {
+    0%, 100% { transform: translateX(0) scale(1); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-6px) scale(1); }
+    20%, 40%, 60%, 80% { transform: translateX(6px) scale(1); }
+}
+
+.animate-shake {
+    animation: shake 0.4s cubic-bezier(.36,.07,.19,.97) both;
+}
+
+.dropzone-active {
+    border-color: #4f46e5 !important;
+    background-color: rgba(79, 70, 229, 0.1) !important;
+}

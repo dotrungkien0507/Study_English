@@ -1,0 +1,34 @@
+{
+  "vocabulary": [
+    {
+      "id": 1,
+      "topic": "Animal",
+      "lesson": "Lesson 1",
+      "english": "Cat",
+      "vietnamese": "Con mèo",
+      "phonetic": "/kæt/",
+      "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400",
+      "example": "My cat is very cute."
+    },
+    {
+      "id": 2,
+      "topic": "Animal",
+      "lesson": "Lesson 1",
+      "english": "Dog",
+      "vietnamese": "Con chó",
+      "phonetic": "/dɒɡ/",
+      "image": "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=400",
+      "example": "The dog is barking."
+    },
+    {
+      "id": 3,
+      "topic": "Fruit",
+      "lesson": "Lesson 2",
+      "english": "Apple",
+      "vietnamese": "Quả táo",
+      "phonetic": "/ˈæp.əl/",
+      "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6faa6?w=400",
+      "example": "I eat an apple every day."
+    }
+  ]
+}
